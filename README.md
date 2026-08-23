@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -24,7 +24,7 @@
   
   <div id="menuContainer"></div>
 
-  <a href="table9_page9.html" class="nav-btn">View Table 9 Cart & Total (Page 9) &rarr;</a>
+  <a href="https://kshitij-bhuwania.github.io/table-9-checkout/" class="nav-btn">View Table 9 Cart & Total (Page 9) &rarr;</a>
 
   <script>
     const TABLE_KEY = "cart_table_9";
